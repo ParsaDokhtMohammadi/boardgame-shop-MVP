@@ -1,0 +1,208 @@
+{
+  "brand": "تاس و کارت",
+  "nav": {
+    "home": "خانه",
+    "products": "بازی‌ها",
+    "dashboard": "حساب من",
+    "contact": "تماس",
+    "cart": "سبد خرید",
+    "search": "جستجوی بازی...",
+    "menu": "منو"
+  },
+  "common": {
+    "addToCart": "افزودن به سبد",
+    "added": "افزوده شد",
+    "outOfStock": "ناموجود",
+    "inStock": "موجود",
+    "lowStock": "فقط {{count}} عدد باقی مانده",
+    "viewDetails": "مشاهده جزئیات",
+    "shopNow": "خرید کنید",
+    "viewAll": "مشاهده همه",
+    "loading": "در حال بارگذاری...",
+    "currency": "تومان",
+    "off": "{{percent}}٪ تخفیف",
+    "from": "از",
+    "to": "تا",
+    "players": "{{min}} تا {{max}} نفر",
+    "age": "از {{age}} سال",
+    "minutes": "{{count}} دقیقه",
+    "reviews": "{{count}} نظر",
+    "continueShopping": "ادامه خرید",
+    "remove": "حذف",
+    "quantity": "تعداد",
+    "subtotal": "جمع جزء",
+    "shipping": "هزینه ارسال",
+    "free": "رایگان",
+    "total": "مجموع",
+    "save": "ذخیره",
+    "cancel": "انصراف",
+    "edit": "ویرایش"
+  },
+  "home": {
+    "heroEyebrow": "بنداز. بازی کن. ببر.",
+    "heroTitle": "بازی‌های رومیزی ممتاز برای هر میز",
+    "heroSubtitle": "بازی‌های استراتژیک، خانوادگی و مهمانی منتخب، درب منزل شما.",
+    "heroCta": "مشاهده مجموعه",
+    "heroCtaSecondary": "پرفروش‌ترین‌ها",
+    "discountedTitle": "تخفیف‌های ویژه",
+    "discountedSubtitle": "پیشنهادهای محدود روی محبوب‌ترین‌ها",
+    "bestSellingTitle": "پرفروش‌ترین‌ها",
+    "bestSellingSubtitle": "بازی‌هایی که همه درباره‌شان حرف می‌زنند",
+    "categoriesTitle": "خرید بر اساس دسته",
+    "categoriesSubtitle": "بازی بعدی‌ات را پیدا کن",
+    "whyTitle": "چرا از ما بخرید",
+    "whySubtitle": "فراتر از یک فروشگاه",
+    "why": {
+      "deliveryTitle": "ارسال سریع",
+      "deliveryText": "ارسال تا ۲۴ ساعت با رهگیری تا درب منزل.",
+      "paymentTitle": "پرداخت امن",
+      "paymentText": "پرداخت رمزگذاری‌شده با تمام روش‌های اصلی.",
+      "authenticTitle": "محصولات اصل",
+      "authenticText": "بازی‌های دارای لایسنس رسمی، پلمب و اصل.",
+      "supportTitle": "پشتیبانی مشتری",
+      "supportText": "افراد واقعی، آماده کمک در هفت روز هفته."
+    },
+    "reviewsTitle": "نظر بازیکنان",
+    "reviewsSubtitle": "محبوب در هزاران شب بازی",
+    "recentlyViewedTitle": "بازدیدهای اخیر",
+    "newsletterTitle": "به باشگاه شب بازی بپیوندید",
+    "newsletterSubtitle": "دسترسی زودهنگام به تخفیف‌ها و محصولات جدید.",
+    "newsletterPlaceholder": "ایمیل خود را وارد کنید",
+    "newsletterCta": "عضویت"
+  },
+  "products": {
+    "title": "همه بازی‌ها",
+    "resultCount": "{{count}} بازی",
+    "searchPlaceholder": "جستجوی بازی...",
+    "filters": "فیلترها",
+    "category": "دسته‌بندی",
+    "allCategories": "همه دسته‌ها",
+    "priceRange": "محدوده قیمت",
+    "minRating": "حداقل امتیاز",
+    "availability": "موجودی",
+    "inStockOnly": "فقط موجود",
+    "discountedOnly": "فقط تخفیف‌دار",
+    "sortBy": "مرتب‌سازی",
+    "clearFilters": "حذف فیلترها",
+    "noResults": "بازی‌ای با این فیلترها یافت نشد",
+    "noResultsHint": "فیلترها را تغییر دهید یا حذف کنید.",
+    "sort": {
+      "newest": "جدیدترین",
+      "priceAsc": "قیمت: کم به زیاد",
+      "priceDesc": "قیمت: زیاد به کم",
+      "rating": "بیشترین امتیاز",
+      "bestSelling": "پرفروش‌ترین"
+    }
+  },
+  "product": {
+    "description": "توضیحات",
+    "details": "مشخصات بازی",
+    "category": "دسته‌بندی",
+    "ageLabel": "سن پیشنهادی",
+    "playersLabel": "تعداد بازیکن",
+    "playtimeLabel": "مدت بازی",
+    "stockLabel": "موجودی",
+    "relatedTitle": "شاید بپسندید",
+    "reviewsTitle": "نظرات",
+    "noReviews": "هنوز نظری ثبت نشده است.",
+    "backToProducts": "بازگشت به بازی‌ها"
+  },
+  "cart": {
+    "title": "سبد خرید شما",
+    "empty": "سبد خرید شما خالی است",
+    "emptyHint": "به نظر می‌رسد هنوز بازی‌ای اضافه نکرده‌اید.",
+    "promoPlaceholder": "کد تخفیف",
+    "applyPromo": "اعمال",
+    "summary": "خلاصه سفارش",
+    "checkout": "ادامه به پرداخت",
+    "itemCount": "{{count}} کالا"
+  },
+  "checkout": {
+    "title": "تسویه حساب",
+    "customerInfo": "اطلاعات مشتری",
+    "fullName": "نام و نام خانوادگی",
+    "email": "ایمیل",
+    "phone": "تلفن",
+    "shipping": "اطلاعات ارسال",
+    "address": "آدرس",
+    "city": "شهر",
+    "postalCode": "کد پستی",
+    "country": "کشور",
+    "payment": "روش پرداخت",
+    "card": "کارت اعتباری / بانکی",
+    "paypal": "پی‌پال",
+    "cod": "پرداخت در محل",
+    "placeOrder": "ثبت سفارش",
+    "orderSummary": "خلاصه سفارش"
+  },
+  "success": {
+    "title": "سفارش ثبت شد!",
+    "subtitle": "از خرید شما سپاسگزاریم. سفارش شما در راه است.",
+    "orderNumber": "شماره سفارش",
+    "orderDate": "تاریخ سفارش",
+    "summary": "خلاصه سفارش",
+    "viewOrders": "مشاهده سفارش‌های من"
+  },
+  "dashboard": {
+    "title": "حساب من",
+    "tabs": {
+      "orders": "سفارش‌ها",
+      "payments": "پرداخت‌ها",
+      "profile": "پروفایل"
+    },
+    "orders": {
+      "title": "تاریخچه سفارش‌ها",
+      "empty": "هنوز سفارشی ندارید.",
+      "order": "سفارش",
+      "date": "تاریخ",
+      "status": "وضعیت",
+      "items": "اقلام",
+      "total": "مجموع",
+      "viewDetails": "مشاهده جزئیات"
+    },
+    "status": {
+      "processing": "در حال پردازش",
+      "shipped": "ارسال شده",
+      "delivered": "تحویل شده"
+    },
+    "payments": {
+      "title": "تاریخچه پرداخت",
+      "empty": "پرداختی برای نمایش وجود ندارد.",
+      "method": "روش",
+      "amount": "مبلغ"
+    },
+    "profile": {
+      "title": "اطلاعات پروفایل",
+      "name": "نام و نام خانوادگی",
+      "email": "ایمیل",
+      "phone": "تلفن",
+      "address": "آدرس",
+      "saved": "پروفایل ذخیره شد",
+      "saveChanges": "ذخیره تغییرات"
+    }
+  },
+  "contact": {
+    "title": "با ما در تماس باشید",
+    "subtitle": "سوالی درباره بازی یا سفارش‌تان دارید؟ خوشحال می‌شویم بشنویم.",
+    "name": "نام شما",
+    "email": "ایمیل شما",
+    "message": "پیام",
+    "send": "ارسال پیام",
+    "infoTitle": "اطلاعات فروشگاه",
+    "address": "خیابان میپل، پلاک ۱۲۳، شهر رومیزی",
+    "phone": "۰۲۱-۰۱۰۲۰۴۰",
+    "hours": "همه روزه ۹:۰۰ تا ۲۱:۰۰"
+  },
+  "notFound": {
+    "title": "بازی تمام شد",
+    "subtitle": "صفحه‌ای که دنبالش بودید از روی میز افتاد.",
+    "cta": "بازگشت به خانه"
+  },
+  "footer": {
+    "tagline": "فروشگاه دوست‌داشتنی بازی‌های رومیزی محله شما.",
+    "shop": "فروشگاه",
+    "account": "حساب",
+    "help": "راهنما",
+    "rights": "تمام حقوق محفوظ است."
+  }
+}

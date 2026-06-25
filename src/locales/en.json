@@ -1,0 +1,208 @@
+{
+  "brand": "Dice & Deck",
+  "nav": {
+    "home": "Home",
+    "products": "Games",
+    "dashboard": "My Account",
+    "contact": "Contact",
+    "cart": "Cart",
+    "search": "Search games...",
+    "menu": "Menu"
+  },
+  "common": {
+    "addToCart": "Add to cart",
+    "added": "Added",
+    "outOfStock": "Out of stock",
+    "inStock": "In stock",
+    "lowStock": "Only {{count}} left",
+    "viewDetails": "View details",
+    "shopNow": "Shop now",
+    "viewAll": "View all",
+    "loading": "Loading...",
+    "currency": "$",
+    "off": "{{percent}}% OFF",
+    "from": "From",
+    "to": "to",
+    "players": "{{min}}–{{max}} players",
+    "age": "Age {{age}}+",
+    "minutes": "{{count}} min",
+    "reviews": "{{count}} reviews",
+    "continueShopping": "Continue shopping",
+    "remove": "Remove",
+    "quantity": "Quantity",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "free": "Free",
+    "total": "Total",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit"
+  },
+  "home": {
+    "heroEyebrow": "Roll. Play. Win.",
+    "heroTitle": "Premium board games for every table",
+    "heroSubtitle": "Hand-picked strategy, family and party games delivered to your door.",
+    "heroCta": "Browse the collection",
+    "heroCtaSecondary": "Top sellers",
+    "discountedTitle": "On sale now",
+    "discountedSubtitle": "Limited-time deals on fan favourites",
+    "bestSellingTitle": "Best sellers",
+    "bestSellingSubtitle": "The games everyone is talking about",
+    "categoriesTitle": "Shop by category",
+    "categoriesSubtitle": "Find your next obsession",
+    "whyTitle": "Why play with us",
+    "whySubtitle": "More than just a shop",
+    "why": {
+      "deliveryTitle": "Fast delivery",
+      "deliveryText": "Dispatched within 24 hours, tracked to your door.",
+      "paymentTitle": "Secure payment",
+      "paymentText": "Encrypted checkout with every major method.",
+      "authenticTitle": "Authentic products",
+      "authenticText": "Officially licensed games, sealed and genuine.",
+      "supportTitle": "Customer support",
+      "supportText": "Real people, ready to help seven days a week."
+    },
+    "reviewsTitle": "What players say",
+    "reviewsSubtitle": "Loved by thousands of game nights",
+    "recentlyViewedTitle": "Recently viewed",
+    "newsletterTitle": "Join the game night club",
+    "newsletterSubtitle": "Get early access to deals and new releases.",
+    "newsletterPlaceholder": "Enter your email",
+    "newsletterCta": "Subscribe"
+  },
+  "products": {
+    "title": "All games",
+    "resultCount": "{{count}} games",
+    "searchPlaceholder": "Search games...",
+    "filters": "Filters",
+    "category": "Category",
+    "allCategories": "All categories",
+    "priceRange": "Price range",
+    "minRating": "Minimum rating",
+    "availability": "Availability",
+    "inStockOnly": "In stock only",
+    "discountedOnly": "On sale only",
+    "sortBy": "Sort by",
+    "clearFilters": "Clear filters",
+    "noResults": "No games match your filters",
+    "noResultsHint": "Try adjusting or clearing your filters.",
+    "sort": {
+      "newest": "Newest",
+      "priceAsc": "Price: low to high",
+      "priceDesc": "Price: high to low",
+      "rating": "Highest rated",
+      "bestSelling": "Best selling"
+    }
+  },
+  "product": {
+    "description": "Description",
+    "details": "Game details",
+    "category": "Category",
+    "ageLabel": "Recommended age",
+    "playersLabel": "Players",
+    "playtimeLabel": "Playtime",
+    "stockLabel": "Availability",
+    "relatedTitle": "You may also like",
+    "reviewsTitle": "Reviews",
+    "noReviews": "No reviews yet.",
+    "backToProducts": "Back to games"
+  },
+  "cart": {
+    "title": "Your cart",
+    "empty": "Your cart is empty",
+    "emptyHint": "Looks like you haven't added any games yet.",
+    "promoPlaceholder": "Promo code",
+    "applyPromo": "Apply",
+    "summary": "Order summary",
+    "checkout": "Proceed to checkout",
+    "itemCount": "{{count}} items"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "customerInfo": "Customer information",
+    "fullName": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "shipping": "Shipping details",
+    "address": "Address",
+    "city": "City",
+    "postalCode": "Postal code",
+    "country": "Country",
+    "payment": "Payment method",
+    "card": "Credit / debit card",
+    "paypal": "PayPal",
+    "cod": "Cash on delivery",
+    "placeOrder": "Place order",
+    "orderSummary": "Order summary"
+  },
+  "success": {
+    "title": "Order placed!",
+    "subtitle": "Thank you for your purchase. Your order is on its way.",
+    "orderNumber": "Order number",
+    "orderDate": "Order date",
+    "summary": "Order summary",
+    "viewOrders": "View my orders"
+  },
+  "dashboard": {
+    "title": "My account",
+    "tabs": {
+      "orders": "Orders",
+      "payments": "Payments",
+      "profile": "Profile"
+    },
+    "orders": {
+      "title": "Order history",
+      "empty": "You have no orders yet.",
+      "order": "Order",
+      "date": "Date",
+      "status": "Status",
+      "items": "Items",
+      "total": "Total",
+      "viewDetails": "View details"
+    },
+    "status": {
+      "processing": "Processing",
+      "shipped": "Shipped",
+      "delivered": "Delivered"
+    },
+    "payments": {
+      "title": "Payment history",
+      "empty": "No payments to show.",
+      "method": "Method",
+      "amount": "Amount"
+    },
+    "profile": {
+      "title": "Profile details",
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "saved": "Profile saved",
+      "saveChanges": "Save changes"
+    }
+  },
+  "contact": {
+    "title": "Get in touch",
+    "subtitle": "Questions about a game or your order? We'd love to hear from you.",
+    "name": "Your name",
+    "email": "Your email",
+    "message": "Message",
+    "send": "Send message",
+    "infoTitle": "Store information",
+    "address": "123 Meeple Street, Tabletop City",
+    "phone": "+1 (555) 010-2040",
+    "hours": "Open daily 9:00 – 21:00"
+  },
+  "notFound": {
+    "title": "Game over",
+    "subtitle": "The page you're looking for rolled off the table.",
+    "cta": "Back to home"
+  },
+  "footer": {
+    "tagline": "Your friendly neighbourhood board game store.",
+    "shop": "Shop",
+    "account": "Account",
+    "help": "Help",
+    "rights": "All rights reserved."
+  }
+}

@@ -1,0 +1,84 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/vazirmatn';
+
+/* ------------------------------------------------------------------ */
+/* Design system — board game store                                    */
+/* Branding: cream surface, warm yellow + rich red accents, ink black  */
+/* ------------------------------------------------------------------ */
+@theme {
+  --font-sans: 'Vazirmatn Variable', ui-sans-serif, system-ui, sans-serif;
+
+  /* Surfaces */
+  --color-cream-50: #fdfaf3;
+  --color-cream-100: #f9f1df;
+  --color-cream-200: #f3e7c9;
+
+  /* Warm yellow (primary brand) */
+  --color-amber-400: #f5b833;
+  --color-amber-500: #eaa520;
+  --color-amber-600: #d9920f;
+
+  /* Rich red (accent) */
+  --color-brick-400: #e0463a;
+  --color-brick-500: #cf3024;
+  --color-brick-600: #b21e16;
+  --color-brick-700: #8c1610;
+
+  /* Ink (text / dark surfaces) */
+  --color-ink-700: #2b2620;
+  --color-ink-800: #1d1a16;
+  --color-ink-900: #14110e;
+
+  /* Semantic tokens */
+  --color-background: var(--color-cream-50);
+  --color-surface: #ffffff;
+  --color-primary: var(--color-amber-500);
+  --color-accent: var(--color-brick-500);
+  --color-foreground: var(--color-ink-800);
+
+  --radius-card: 1.25rem;
+
+  --shadow-card: 0 10px 30px -12px rgb(20 17 14 / 0.18);
+  --shadow-lift: 0 22px 45px -18px rgb(20 17 14 / 0.28);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  /* Honour reduced-motion preferences */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  /* hide scrollbar for carousels while keeping scroll */
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
